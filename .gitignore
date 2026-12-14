@@ -1,0 +1,9 @@
+# Non pubblicare dati raccolti o backup
+*.xlsx
+*.xls
+*.json
+*.zip
+*.bak
+Backup*/
+.DS_Store
+Thumbs.db
